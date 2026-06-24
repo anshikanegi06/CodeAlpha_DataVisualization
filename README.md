@@ -1,6 +1,9 @@
 **CodeAlpha Data Visualization - Task 2**
+
 Internship Domain: Data Analytics
+
 Submitted By:Anshika Negi
+
 Organization:CodeAlpha
 
 **Project Overview**
